@@ -1,5 +1,15 @@
-P = 10000
-R = 5
-T = 3
+# SimpleInterest.py
+
+# Principal, Rate, Time
+P = 10000  # Principal amount
+R = 5      # Annual interest rate
+T = 3      # Time in years
+
+# Simple Interest
 SI = (P * R * T) / 100
-print(f"Simple Interest{SI}:")
+
+# Compound Interest
+CI = P * ((1 + R / 100) ** T) - P
+
+print(f"Simple Interest: ₹{SI}")
+print(f"Compound Interest: ₹{round(CI, 2)}")
